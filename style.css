@@ -5,20 +5,30 @@
 }
 
 body{
+   margin: 0;
+    padding: 0;
+    background-color: #2f4a7a;
     font-family: Arial, sans-serif;
-    background: #1e3c72;
-    text-align: center;
-    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 
 .container{
-    background: white;
-    color: black;
-    width: 100%;
-    margin:20% ;
-    padding: 45px;
-    border-radius: 10px;
-    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+
+    background: #e9e9e9;         
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin: auto; 
+    margin-top: 30px;  
+    width: 100%; 
+    top: 20%;
+    margin-left: 10%;
+    margin-right: 10%;
+    position: relative;
+    left: 10rem;
 }
 h2{
     margin-bottom: 20px;
@@ -26,11 +36,10 @@ h2{
     justify-content: center;
 }
 input{
-    width: 90%;
+     width: 100%;
     padding: 8px;
     margin: 8px 0;
-    border-radius: px;
-    border: 1px solid gray;
+    box-sizing: border-box;
 }
   select {
     width: 95%;
@@ -40,7 +49,7 @@ input{
 }
 
 button {
-    padding: 10px 20px;
+    padding: 8px 20px;
     border: none;
     background: #1e3c72;
     color: white;
@@ -83,11 +92,7 @@ button:hover {
     width: 100%;
     top: 10em;
     position: relative;
-
 }
 
 .login-container h2{
-    color: black;
 }
-
-    
