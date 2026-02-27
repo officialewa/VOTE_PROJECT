@@ -48,7 +48,7 @@ function login(redirectPage) {
 
     // Example validation
 
-    if (username === "Emmanuel Ewa" && passwoord === "201314"){
+    if (username === "Emmanuel" && passwoord === "12345"){
         // Login success  → redirect
         window.location.href = redirectPage;
     } else {

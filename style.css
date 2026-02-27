@@ -72,15 +72,25 @@ button:hover {
 
         /* LOGIN SECTION */
 
-      /* body{
-        font-family: Arial,  sans-serif;
-        background: #f5f5f5;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100vh;
-        color: black;
-      }   */
+      .bodi{
+    font-family: Arial,  sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;  
+    width: 100%; 
+    top: 20%;
+    margin-left: 0%;
+    margin-right: 10%;
+    align-items: center;
+    height: 60vh;
+    position: relative;
+    left: 10rem;
+    color: black;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/035/368/409/small_2x/ai-generated-presidential-election-in-united-states-of-america-ballot-box-on-usa-flag-background-free-photo.jpg);
+    background-repeat: no-repeat;
+    background-position-y: top;
+}  
 
 .login-container{
     background: white;
@@ -89,6 +99,7 @@ button:hover {
     justify-content: center;
     height: 50vh;
     margin-left: 45%;
+    background-color: tomato;
     width: 100%;
     top: 10em;
     position: relative;

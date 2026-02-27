@@ -1,20 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Voter Login</title>
-</head> 
-<body class="body">
-    
-<div class="login-container">
-    <h2 style="justify-content: center;">Voters Login</h2>
-    <div class="error" id="error"></div>
-    <input type="text" id="username" placeholder="username">
-    <input type="password" id="password" placeholder="password">
-    <button onclick="return login('index.html')">Login</button>
+    <title>Voting App</title>
+</head>
+<body>
+   <div class="container">
+    <h2>Voting System</h2>
+
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="number" id="age" placeholder="Enter your age">
+
+    <select id="candidate">
+        <option value="">-- Select Candidate --</option>
+        <option value="atiku">Atiku</option>
+        <option value="tinubu">Tinubu</option>
+        <option value="obi">Peter Obi</option>
+    </select>
+
+    <br>
+    <button onclick="vote()">Vote</button>
+
+    <p id="error" class="error"></p>
+
+    <div class="results">
+        <h3>Total Votes: <span id="totalVotes">0</span></h3>
+        <p>Atiku: <span id="atikuVotes">0</span></p>
+        <p>Tinubu: <span id="tinubuVotes">0</span></p>
+        <p>Peter Obi: <span id="obiVotes">0</span></p>
+    </div>
+    <script src="script.js"></script>
 </div>
- <script src="script.js"></script>   
 </body>
 </html>
