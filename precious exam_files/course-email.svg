@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="53" viewBox="0 0 54 53">
+    <g fill="none" fill-rule="evenodd">
+        <g fill-rule="nonzero">
+            <g>
+                <g>
+                    <g>
+                        <path fill="#686FC7" d="M26.334 0c14.545 0 26.334 11.791 26.334 26.334 0 14.545-11.79 26.334-26.334 26.334C11.789 52.668 0 40.878 0 26.334 0 11.791 11.79 0 26.334 0z" transform="translate(-660 -681) translate(309 681) translate(19) translate(332.64)"/>
+                        <g fill="#FFF">
+                            <path d="M25.192 1.044l-11.97 9.284c-.133.1-.29.15-.449.15-.157 0-.315-.05-.448-.15L.355 1.044C.133 1.393 0 1.803 0 2.245V14.22c0 1.238 1.007 2.246 2.245 2.246h21.056c1.239 0 2.246-1.008 2.246-2.246V2.245c0-.442-.133-.852-.355-1.2z" transform="translate(-660 -681) translate(309 681) translate(19) translate(332.64) translate(13.86 18.018)"/>
+                            <path d="M23.301 0H2.245c-.23 0-.448.045-.658.11l11.186 8.684L23.96.11c-.21-.065-.427-.11-.658-.11z" transform="translate(-660 -681) translate(309 681) translate(19) translate(332.64) translate(13.86 18.018)"/>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
